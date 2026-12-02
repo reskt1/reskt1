@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/aot.png" width="100%">
+<img src="./assets/image.jpg" width="100%">
 
 </div>
 
